@@ -21,6 +21,11 @@ npm run build    # production build in dist/
 - **Type scale**: nothing below 13px. Latin uses Plus Jakarta Sans; Arabic uses IBM Plex Sans Arabic with looser leading and no letter-spacing.
 - Deep links for review: `?lang=ar&theme=light`.
 
+## Brand and naming
+
+- **Olivest logo designer brief** (Arabic answers to the designer questionnaire): https://claude.ai/artifact/XUMbbe5SxyeAdPbJJLyxDH
+- Status: Olivest is the name being worked on. Trademark searches in Jordan and the Gulf are not done, and olivest.vc is not registered. olivest.io is registered (Spaceship, expires 2027-12-15, nameservers on Cloudflare).
+
 ## Deployment
 
 Pushes to `main` build and publish to GitHub Pages through `.github/workflows/deploy.yml`.
