@@ -3,5 +3,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "olivest-preview-vestra2",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "dist", "not_found_handling": "single-page-application" }
+  "assets": { "directory": "dist", "not_found_handling": "single-page-application" },
+  // Public custom domain on the olivest.io zone.
+  "routes": [{ "pattern": "map.preview.olivest.io", "custom_domain": true }]
 }
